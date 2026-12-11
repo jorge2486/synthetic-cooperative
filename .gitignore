@@ -1,0 +1,11 @@
+# Generated data: rebuild it by running the scripts
+data/
+*.db
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
